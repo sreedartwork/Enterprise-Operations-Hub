@@ -2109,3 +2109,61 @@ This verifies one completed request after one approval-decision change. It does 
 ### Next Step
 
 Continue V2 release closeout with a formal regression test matrix and documentation review.
+
+## 2026-11-14 — V2 SharePoint Homepage Release and Navigation Verification
+
+### Objective
+
+Improve the existing Enterprise Operations Hub SharePoint homepage and verify access to Power Apps and the Operations Dashboard without rebuilding existing workflows.
+
+### Completed Improvements
+
+- Published the updated SharePoint homepage on November 14, 2026.
+- Added descriptions beneath Request Access and Track Requests.
+- Preserved the existing Quick Links.
+- Reviewed desktop and mobile previews.
+- Retained the existing Request Metrics web part.
+
+### Verified Results
+
+| Test | Result |
+| --- | --- |
+| Updated homepage published | PASS |
+| Request descriptions visible | PASS |
+| Submit Access Request opens Power Apps | PASS |
+| New request form opens | PASS |
+| My Requests screen displays records | PASS |
+| Request Metrics dashboard displays data | PASS |
+| See full list opens Request Metrics | PASS |
+
+### Dashboard Snapshot
+
+| Metric | Displayed Value |
+| --- | ---: |
+| Total Requests | 33 |
+| Pending Approval | 7 |
+| Approved | 5 |
+| In Progress | 1 |
+| Completed | 7 |
+| Overdue | 14 |
+
+Dashboard values were visually consistent across the homepage and full list. Underlying calculations were not independently retested.
+
+### Future Improvements
+
+- Improve mobile dashboard presentation.
+- Configure direct navigation to the new-request form.
+- Correct the previously selected request title appearing on the blank form.
+- Perform additional workflow regression testing as needed.
+
+### Upcoming Milestones
+
+- November 16, 2026 — Homepage release: completed November 14.
+- November 23, 2026 — Portfolio case study publication.
+- December 7, 2026 — Final polish and upgrade planning.
+
+### Status
+
+PASS — Homepage release and navigation verification completed November 14, 2026.
+
+New-request submission and approval automation were not retested during this verification.
