@@ -1,8 +1,8 @@
 # Enterprise Operations Hub — Volume 2 Case Study
 
-**Project Type:** Microsoft 365 IT Operations and Governance  
-**Technologies:** SharePoint Online, Power Apps, Power Automate  
-**Project Status:** Portfolio Demonstration  
+**Project Type:** Microsoft 365 IT Operations and Governance
+**Technologies:** SharePoint Online, Power Apps, Power Automate
+**Project Status:** Portfolio Demonstration
 **Production Status:** Not production-ready
 
 ## Executive Overview
