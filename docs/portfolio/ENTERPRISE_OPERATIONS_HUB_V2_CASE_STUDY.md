@@ -5,6 +5,12 @@
 **Project Status:** Portfolio Demonstration
 **Production Status:** Not production-ready
 
+## Published SharePoint Homepage
+
+![Enterprise Operations Hub V2 published homepage](../../screenshots/v2/enterprise-operations-hub-v2-homepage-final.png)
+
+*Published SharePoint homepage showing request submission, request tracking, and the Operations Dashboard.*
+
 ## Executive Overview
 
 Enterprise Operations Hub is a Microsoft 365-based IT operations solution designed to demonstrate structured access-request management, workflow automation, SLA tracking, security separation, and operational reporting.
