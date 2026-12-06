@@ -2,3 +2,12 @@
 ._*
 docs/environment-setup.local.md
 IMAGES/
+# Private screenshot working files
+*.psd
+/screenshots/*-redacted.png
+/screenshots/*.tmp.png
+/screenshots/open screenshots_*.png
+
+# Local duplicate screenshots
+/screenshots/v2/01-access-requests-overview.png
+/screenshots/v2/02-my-requests-completed-request.png
