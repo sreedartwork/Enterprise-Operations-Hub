@@ -53,6 +53,36 @@ Sequential duplicate-prevention replay testing passed. Simultaneous-request stre
 
 Approval processing and administrator fulfillment are distinct stages. Approval authorizes requested work, while fulfillment records execution.
 
+## Request Lifecycle — Interface and Workflow Evidence
+
+The following sanitized screenshots illustrate the request management interfaces and approval workflow configuration.
+
+### 1. Employee Access Request Submission
+
+![Employee Access Request Form](../../screenshots/04-new-access-request-form.png)
+
+*Power Apps interface for submitting access requests.*
+
+### 2. Employee Request Tracking
+
+![My Requests Interface](../../screenshots/enterprise-operations-hub-my-requests.png)
+
+*Employee-facing interface showing request tracking and completion status.*
+
+### 3. Administrator Fulfillment
+
+![Administrator Fulfillment Interface](../../screenshots/03-admin-view-completed-fulfillment.png)
+
+*Administrator interface showing request status, SLA tracking, and recorded fulfillment information.*
+
+### 4. Automated Approval Workflow
+
+![Power Automate Approval Workflow](../../screenshots/power-automate-approval-workflow.png)
+
+*Power Automate workflow configuration illustrating approval processing and conditional branching.*
+
+These screenshots include development interfaces and demonstration records. They do not independently establish production readiness or actual resource permission grants.
+
 ## SLA Management
 
 The solution implements four calendar-elapsed SLA policies:
@@ -133,6 +163,23 @@ These results apply only to the tested scenarios and do not represent exhaustive
 
 ## Future Development
 
+### Volume 2.5 — Power BI Analytics (Planned)
+
+Volume 2.5 will extend the existing operational reporting capabilities through Power BI integration.
+
+Planned capabilities include:
+
+- SharePoint Online data connectivity
+- Data modeling and DAX calculations
+- Interactive executive KPI dashboard
+- Request volume and status analysis
+- SLA compliance and overdue request reporting
+- Average request completion time
+- Historical trends and interactive filters
+- SharePoint dashboard integration, subject to licensing and environment requirements
+
+### Volume 3 — Production Hardening
+
 Volume 3 priorities include expanded security testing, dynamic approval routing, concurrency hardening, scalable reporting, monitoring improvements, and deployment automation.
 
 ## Supporting Documentation
@@ -145,6 +192,8 @@ Volume 3 priorities include expanded security testing, dynamic approval routing,
 
 ## Portfolio Release Status
 
-**Draft prepared for November 23, 2026 publication.**
+**V2 portfolio documentation finalized: December 6, 2026.**
+
+This release includes the published SharePoint homepage, sanitized request lifecycle screenshots, documented regression testing results, and the planned V2.5 Power BI analytics roadmap.
 
 This case study documents a portfolio/development demonstration and does not claim production security certification or production readiness.
